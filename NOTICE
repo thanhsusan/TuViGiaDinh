@@ -1,0 +1,10 @@
+Tử Vi Gia Đình — Ứng dụng lập lá số & luận giải Tử Vi ngoại tuyến cho gia đình.
+Copyright (c) 2026 Tử Vi Gia Đình Contributors.
+Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0-only). See ./LICENSE.
+
+Third-Party Open Source Attribution:
+- Sovana Core (sovana-geo-time, sovana-kernel, sovana-solver v0.4.0)
+  Copyright (c) 2026 Nguyễn Thanh Thế — Sovana Lab
+  Source: https://github.com/sovana-lab/sovana
+  License: AGPL-3.0-only
+  Note: "SOVANA™" and "VẬN MỆNH™" are trademarks of Sovana Lab and are referenced solely for attribution.
